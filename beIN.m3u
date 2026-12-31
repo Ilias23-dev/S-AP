@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-id="AlAoulaInter" tvg-name="Al Aoula Inter" tvg-logo="https://mediterranee-audiovisuelle.com/wp-content/uploads/2025/10/Al-Aoula-logo.png" group-title="Morocco",Al Aoula Inter
+https://snrtworker.rzntv.workers.dev/?id=alaoula.m3u8
+
+#EXTINF:-1 tvg-id="2M" tvg-name="2M" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2M_TV_logo.svg/3840px-2M_TV_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Morocco",2M
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/index.m3u8
+
 #EXTINF:-1 tvg-id="beIN1TOD" tvg-name="Heart of the beast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/3840px-BeIN_Sports_logo_%28vertical_version%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="beIN SPORTS",beIN 1 TOD
 https://r467--1pqdyczv.c.scdns.io/stream/v1/hls/3fdZObcM-ye-h3chZHNDFw/1797395889/www.faselhd.cc/all/197.247.65.9/yes/MA/0/01-02/1/b79b055f6747627940e5ee9e9f45202d/160_hd1080b_playlist.m3u8
 
