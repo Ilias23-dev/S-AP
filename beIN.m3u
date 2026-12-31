@@ -4,8 +4,7 @@
 https://snrtworker.rzntv.workers.dev/?id=alaoula.m3u8
 
 #EXTINF:-1 tvg-id="2M" tvg-name="2M" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2M_TV_logo.svg/3840px-2M_TV_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Morocco",2M
-#EXTVLCOPT:http-referrer=http://www.radio2m.ma/
-https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/index.m3u8
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 
 #EXTINF:-1 tvg-id="beIN1TOD" tvg-name="Heart of the beast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/3840px-BeIN_Sports_logo_%28vertical_version%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="beIN SPORTS",beIN 1 TOD
 https://r467--1pqdyczv.c.scdns.io/stream/v1/hls/3fdZObcM-ye-h3chZHNDFw/1797395889/www.faselhd.cc/all/197.247.65.9/yes/MA/0/01-02/1/b79b055f6747627940e5ee9e9f45202d/160_hd1080b_playlist.m3u8
