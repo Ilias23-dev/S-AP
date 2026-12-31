@@ -3,6 +3,9 @@
 #EXTINF:-1 tvg-id="AlAoulaInter" tvg-name="Al Aoula Inter" tvg-logo="https://mediterranee-audiovisuelle.com/wp-content/uploads/2025/10/Al-Aoula-logo.png" group-title="Morocco",Al Aoula Inter
 https://snrtworker.rzntv.workers.dev/?id=alaoula.m3u8
 
+#EXTINF:-1 tvg-id="Tamazight" tvg-name="Tamazight" tvg-logo="https://yt3.googleusercontent.com/i1eEWpYEBpS5ncAE1T-I0wiuW_95jZQ09gVKjmK72ZjXYEYxRy41Bjse1h7HwKkpxunE6wJFmA=s900-c-k-c0x00ffffff-no-rj" group-title="Morocco",Tamazight
+https://snrtworker.rzntv.workers.dev/?id=tamazight.m3u8
+
 #EXTINF:-1 tvg-id="2M" tvg-name="2M" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2M_TV_logo.svg/3840px-2M_TV_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Morocco",2M
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 
